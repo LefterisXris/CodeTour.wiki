@@ -9,6 +9,7 @@ CodeTour is an IntelliJ Plugin developed in the context of my MSc Thesis. Univer
 ![Build](https://github.com/LefterisXris/CodeTour/workflows/Build/badge.svg)
 [![Version](https://img.shields.io/jetbrains/plugin/v/19227-codetour.svg)](https://plugins.jetbrains.com/plugin/19227-codetour)
 [![Downloads](https://img.shields.io/jetbrains/plugin/d/19227-codetour.svg)](https://plugins.jetbrains.com/plugin/19227-codetour)
+[![Rating](https://img.shields.io/jetbrains/plugin/r/rating/19227-codetour.svg)](https://plugins.jetbrains.com/plugin/19227-codetour)
 
 ## Vision
 
@@ -34,7 +35,7 @@ Features:
 
 - Create new Tours and Steps easily through Editor's Gutter context menu (similar to adding breakpoints) <kbd>Right
   Click on gutter</kbd> > <kbd>Add Tour Step</kbd>
-- HTML support for Step's description (markdown support soon)
+- Markdown and HTML support for Step's description
 - Customizable (location, size, font etc) popup window for Step's description
 - Tree-like view of Tours and their Steps on a Tool Window
 - Code Navigation with single click (on Steps available on Tours Tree)
@@ -81,6 +82,10 @@ repo https://github.com/LefterisXris/CodeTour/discussions
 ### Step Context Menu
 
 ![CodeTour Demo](https://github.com/LefterisXris/CodeTour/blob/main/assets/04-step-context-menu.png)
+
+### Step Editor
+
+![CodeTour Demo](https://github.com/LefterisXris/CodeTour/blob/main/assets/05-step-editor.png)
 
 ### Open Tool Window
 
