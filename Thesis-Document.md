@@ -1,13 +1,13 @@
 # The deliverable documents of the Thesis
 
 ## Thesis Document
-[CodeTour - Master Thesis - Chrysochoidis E. - mai21066.pdf](https://github.com/LefterisXris/CodeTour/files/8992795/CodeTour.-.Master.Thesis.-.Chrysochoidis.E.-.mai21066.pdf)
+
+- [CodeTour - Master Thesis - Chrysochoidis E. - mai21066.pdf](https://github.com/LefterisXris/CodeTour/files/8992795/CodeTour.-.Master.Thesis.-.Chrysochoidis.E.-.mai21066.pdf)
 
 ## Thesis Presentation
 
----------------------
-> `**TODO**`
----------------------
+- [CodeTour - Master Thesis - ppt - Chrysochoidis E. - mai21066.pdf](https://github.com/LefterisXris/CodeTour/files/8996567/CodeTour.-.Master.Thesis.-.ppt.-.Chrysochoidis.E.-.mai21066.pdf)
+
 
 ## Survey
 
