@@ -1,4 +1,4 @@
-# The deliverable documents of the Thesis
+# All the deliverable documents of my Thesis can be found here
 
 ## Thesis Document
 
