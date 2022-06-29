@@ -2,7 +2,7 @@
 
 ## Thesis Document
 
-- [CodeTour - Master Thesis - Chrysochoidis E. - mai21066.pdf]
+- [CodeTour - Master Thesis - Chrysochoidis E. - mai21066.pdf](https://github.com/LefterisXris/CodeTour/files/9008925/CodeTour.-.Master.Thesis.-.Chrysochoidis.E.-.mai21066.pdf)
 
 ## Thesis Presentation
 
